@@ -18,3 +18,5 @@ the blue thing is the ocean
 and if u hit it
 
 you crash.
+
+![plane](screenshot.png)
