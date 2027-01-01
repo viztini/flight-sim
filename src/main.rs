@@ -61,7 +61,7 @@ fn world(p: &Plane, screen: &RenderTarget) {
     draw_plane(vec3(p.pos.x, 0.0, p.pos.z), vec2(SEA_SIZE, SEA_SIZE), None, SEA);
     set_default_camera();
 
-    // the world is drawn tiny and stretched, so the pixels stay chunky
+    // the world is drawn tiny and stretched, so the pixels stay chunky... hahaha... chunky.
     let size = vec2(screen_width(), screen_height());
     let params = DrawTextureParams { dest_size: Some(size), flip_y: true, ..Default::default() };
     draw_texture_ex(&screen.texture, 0.0, 0.0, WHITE, params);
