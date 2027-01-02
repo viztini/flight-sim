@@ -20,3 +20,29 @@ and if u hit it
 you crash.
 
 ![plane](screenshot.png)
+
+### prerequisites
+
+make sure you have [Rust and Cargo](https://rust-lang.org) installed on your machine. You can verify your installation by running:
+
+```bash
+rustc --version
+cargo --version
+```
+
+## how do i play it?
+
+1. clone the repository and navigate to the project's root directory
+   ```bash
+   git clone https://github.com/viztini/flight-sim
+   cd flight-sim
+   ```
+
+2. compile and run using Cargo:
+   ```bash
+   cargo run
+   ```
+
+## what was inspired you?
+
+nuclear option flight sim & geoflyfs
