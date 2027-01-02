@@ -23,12 +23,7 @@ you crash.
 
 ### prerequisites
 
-make sure you have [Rust and Cargo](https://rust-lang.org) installed on your machine. You can verify your installation by running:
-
-```bash
-rustc --version
-cargo --version
-```
+make sure you have [Rust and Cargo](https://rust-lang.org) installed on your machine.
 
 ## how do i play it?
 
